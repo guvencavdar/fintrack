@@ -64,4 +64,4 @@ The UI tests use a separate data file, so they do not change your records.
 - Amounts are typed without thousands separators, for example `1200` or `1200.50`.
 
 
-.
+. . 
