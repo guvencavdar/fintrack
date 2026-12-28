@@ -62,3 +62,6 @@ The UI tests use a separate data file, so they do not change your records.
 - Categories cannot be added or renamed in the app.
 - The currency is always TL.
 - Amounts are typed without thousands separators, for example `1200` or `1200.50`.
+
+
+.
